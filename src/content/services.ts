@@ -72,8 +72,8 @@ export const services: Service[] = [
     summary: "People, products and places captured with honesty and intention.",
     body: "Still images carry worlds. Our photography captures people, products, and places with honesty and intention — no over-styled artifice, just the real thing made beautiful. Paired with our illustration work, which ranges from editorial and character design to custom brand assets, we give clients a visual vocabulary that's entirely their own. Every image we make is designed to get the job done and leave a lasting impression.",
     includes: ["People and portrait photography", "Product photography", "Location and landscape photography", "Editorial and character illustration", "Custom brand assets"],
-    image: "/assets/images/projects/morio2.jpg",
-    imageAlt: "Portrait from a Morio Studios photo shoot",
+    image: "/assets/images/work/coast-7.jpg",
+    imageAlt: "A painted fishing boat resting on the tidal flats at low tide",
   },
   {
     slug: "animation",
